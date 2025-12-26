@@ -1,0 +1,20 @@
+{
+  "files.autoSave": "afterDelay",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnPaste": true,
+  "editor.formatOnType": true,
+  "html.format.contentUnformatted": "",
+  "angular.enable-strict-mode-prompt": false,
+  "angular-schematics.schematicsDefaultOptions": {
+    "angular-*": {
+      "externalTemplate": true
+    },
+    "angular-component": {
+      "skipDisplayBlock": true
+    }
+  },
+  "editor.formatOnSave": true,
+  "angular-schematics.forcedDependencies": {
+    "@ngx-translate/core": "15.0.0"
+  }
+}

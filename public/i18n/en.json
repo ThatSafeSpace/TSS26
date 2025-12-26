@@ -1,0 +1,67 @@
+{
+  "demo": {
+    "title": "BBBBBBBBBbbbbb"
+  },
+  "navigation": {
+    "enter": "Enter Site",
+    "back":"Back"
+  },
+  "info": {
+    "why": {
+      "title": "Why does this site exist?",
+      "text": {
+        "1": "This site has been developed based on our conviction that the free formation of opinions is the prerequisite of a free society.",
+        "2": "Whether it's blasphemy, hate speech, criticism, or other points of views, which people want removed for ideological reasons: On this site they all have a safe place to exist, a Safe Space.",
+        "3": "All entries have been submitted by other users and exist to challenge ideas by preserving them. The views on the site are not my own, nor are they representative of them.",
+        "4": "This is a scientific project."
+      }
+    },
+    "how": {
+      "title": "How does this site work?",
+      "sort": "You can sort, filter and search through existing entries by using the \"Options\" menu.",
+      "submit": "If you wish to submit a new entry for the site, click the \"Write Entry\" button. All entries will be inspected during regular livestreams and you will be sent feedback, if you entered an email adress. Your email adress will be automatically removed from our database when it gets reviewed during the next stream.",
+      "share": "Alternatively you can copy, rate or screenshot individual entries by clicking on them directly."
+    },
+    "what": {
+      "title": "What can I do to help?",
+      "text": "Firstly, make sure to properly care for your own mental as well as physical wellbeing.",
+      "syllabus":{
+        "text": "To do that right you should debate unthinkable ideas avoiding common",
+        "link": "fallacies and biases.",
+        "misc": ""
+      },
+      "contact": {
+        "text": "Additionally, if you want to give us feedback, or follow the delevopment of the site, feel free to reach out to us on ",
+        "link": "these various platforms"
+      },
+      "support": {
+        "text": "As a token of our gratitude financial support will earn you a spot on the \"Wall of Fame\". For further information, click ",
+        "link": "here"
+      }
+    }
+  },
+  "museum": {
+    "title": "Museum",
+    "hub": {
+      "text": "Read, write and evaluate a growing set of entries to stay fit outside of your comfort zone."
+    }
+  },
+  "library": {
+    "title": "Library",
+    "hub": {
+      "text": "The library contains further reading on all kinds of subjects."
+    }
+  },
+  "syllabus":{
+    "title": "Syllabus",
+    "hub":{
+      "text": "Study logical fallacies, cognitive biases, and philosophical razors to continuously train your thinking skills."
+    }
+  },
+  "media": {
+      "title": "Media",
+      "hub":{
+        "text": "Here you can find all videos and pictures related to the project."
+      }
+  }
+}

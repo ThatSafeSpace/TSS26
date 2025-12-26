@@ -1,0 +1,77 @@
+<div id="wrapper_template">
+    <mat-accordion class="card fade-in" displayMode="flat">
+        <mat-expansion-panel expanded="true">
+            <mat-expansion-panel-header>
+                <mat-panel-title>
+                    <u>
+                        <h4>{{ 'info.why.title' | translate }}</h4>
+                    </u>
+                </mat-panel-title>
+            </mat-expansion-panel-header>
+            <div class="padding-1rem">
+                <p>
+                    {{ 'info.why.text.1' | translate }}
+                </p>
+                <p>
+                    {{ 'info.why.text.2' | translate }}
+                </p>
+                <p>
+                    {{ 'info.why.text.3' | translate }}
+                </p>
+                <p style="margin: 0">
+                    {{ 'info.why.text.4' | translate }}
+                </p>
+            </div>
+        </mat-expansion-panel>
+        <mat-expansion-panel>
+            <mat-expansion-panel-header>
+                <mat-panel-title>
+                    <u>
+                        <h4>{{ 'info.how.title' | translate }}</h4>
+                    </u>
+                </mat-panel-title>
+            </mat-expansion-panel-header>
+            <div class="padding-1rem">
+                <p>{{ 'info.how.sort' | translate }}</p>
+                <p>{{ 'info.how.submit' | translate }}</p>
+                <p>{{ 'info.how.share' | translate }}</p>
+            </div>
+        </mat-expansion-panel>
+        <mat-expansion-panel>
+            <mat-expansion-panel-header>
+                <mat-panel-title>
+                    <u>
+                        <h4>{{ 'info.what.title' | translate }}</h4>
+                    </u>
+                </mat-panel-title>
+            </mat-expansion-panel-header>
+            <div class="padding-1rem">
+                <p>{{ 'info.what.text' | translate }}</p>
+                <p>
+                    {{ 'info.what.syllabus.text' | translate }}
+                    <a routerLink="/syllabus" class="darklink">
+                        {{ 'info.what.syllabus.link' | translate }}</a
+                    >
+                    {{ 'info.what.syllabus.misc' | translate }}
+                </p>
+                <p>
+                    {{ 'info.what.contact.text' | translate }}
+                    <a routerLink="/contact" class="darklink">
+                        {{ 'info.what.contact.link' | translate }}</a
+                    >.
+                </p>
+                <p>
+                    {{ 'info.what.support.text' | translate }}
+                    <a routerLink="/support" class="darklink">
+                        {{ 'info.what.support.link' | translate }}</a
+                    >.
+                </p>
+            </div>
+        </mat-expansion-panel>
+        <div class="col-xs-12 line-top line-bottom padding-1rem align-center">
+            <a class="btn btn-success width-unset" routerLink="/hub">
+                {{ 'navigation.enter' | translate }}
+            </a>
+        </div>
+    </mat-accordion>
+</div>

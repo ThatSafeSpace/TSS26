@@ -1,0 +1,93 @@
+<header class="py-2 border-bottom">
+    <!-- Upper menu (default view) -->
+    @if (showUpperLanguageMenu) {
+    <div class="container fade-in">
+        <div class="row align-items-center">
+            <!-- Left: Language button -->
+            <div class="col-3 text-center" (click)="toggleLanguageSettings()">
+                <h4 class="m-0">
+                    <fa-icon [icon]="faLanguage"></fa-icon>
+                </h4>
+            </div>
+
+            <!-- Center: Logo -->
+            <div class="col-6 text-center p-0">
+                <a routerLink="/" routerLinkActive="active">
+                    <h4 id="logo" class="m-0">ThatSafeSpace²</h4>
+                </a>
+            </div>
+
+            <!-- Right: Icons -->
+            <div class="col-3 text-center">
+                <h4 class="m-0">
+                    <a routerLink="/support" routerLinkActive="active" class="me-2">
+                        <fa-icon
+                            class="mr-2"
+                            title="{{ 'donate' | translate }}"
+                            alt="donate"
+                            id="logo"
+                            [icon]="faDonate"
+                        ></fa-icon>
+                    </a>
+                    <a routerLink="/contact" routerLinkActive="active">
+                        <fa-icon [icon]="faSquareShareNodes"></fa-icon>
+                    </a>
+                </h4>
+            </div>
+        </div>
+    </div>
+    }
+
+    <!-- Language selection menu -->
+    @if (languageSelection) {
+    <div class="container fade-in">
+        <div class="row align-items-center">
+            <!-- Back button -->
+            <div class="col-3 text-center" (click)="toggleLanguageSettings()">
+                <h4 class="m-0">
+                    <fa-icon [icon]="faChevronLeft"></fa-icon>
+                </h4>
+            </div>
+
+            <!-- Language options -->
+            <div class="col-6 d-flex justify-content-around">
+                <h4 class="text-decoration-underline m-0" (click)="useLanguage('en')">english</h4>
+                <h4 class="text-decoration-underline m-0" (click)="useLanguage('de')">deutsch</h4>
+            </div>
+
+            <!-- Empty right column -->
+            <div class="col-3"></div>
+        </div>
+    </div>
+    }
+</header>
+
+<!-- 
+  <div id="site-header" *ngIf="router.isActive('/list', true)">
+    <app-menu-start *ngIf="menuObject.start"></app-menu-start>
+    <app-menu *ngIf="menuObject.options"> </app-menu>
+    <app-menu-filter *ngIf="menuObject.filter"></app-menu-filter>
+    <app-menu-filter-language *ngIf="menuObject.filterLang"></app-menu-filter-language>
+    <app-menu-filter-number *ngIf="menuObject.filterNumber"></app-menu-filter-number>
+    
+    <app-menu-sort *ngIf="menuObject.sort"></app-menu-sort>
+    <app-menu-search *ngIf="menuObject.searchbar"></app-menu-search>
+  </div>
+
+  <div id="site-header" *ngIf="router.isActive('/add-entry', true)">
+    <app-menu-add-entry ></app-menu-add-entry>
+  </div>
+
+  <div id="site-header" *ngIf="this.router.url.match('\/entry\/[0-9]+')||this.router.url.match('\/list\/[0-9]+')">
+    <app-menu-statement></app-menu-statement>
+  </div> -->
+@if (showSyllabus) {
+<div id="site-header">
+    <app-syllabus-menu></app-syllabus-menu>
+</div>
+<!-- <div id="site-header" *ngIf="router.isActive('/fallacies', true)||
+      router.isActive('/biases', true)||
+      router.isActive('/razors', true)">
+    <app-syllabus-menu></app-syllabus-menu>
+  </div> -->
+}

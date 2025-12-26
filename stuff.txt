@@ -1,0 +1,19 @@
+<header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b border-gray-200">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="flex h-16 items-center justify-between">
+      <!-- Logo -->
+      <a class="flex items-center gap-2" routerLink="/">
+        <!-- Replace with your logo -->
+        <span class="inline-block h-8 w-8 rounded bg-indigo-600"></span>
+        <span class="text-lg font-semibold text-gray-900">
+            <span class="text-xl font-bold text-indigo-600">ThatSafeSpace² </span>
+            <h1>{{ 'demo.title' | translate }}</h1>
+        </span>
+      </a>
+      <nav class="md:flex items-center gap-6">
+        <button (click)="useLanguage('en')">en</button>
+        <button (click)="useLanguage('de')">de</button>
+      </nav>
+    </div>
+  </div>
+</header>

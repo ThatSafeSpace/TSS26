@@ -1,0 +1,67 @@
+{
+  "demo": {
+    "title": "BBBBBBBBBbbbbb"
+  },
+  "navigation": {
+    "enter": "Seite betreten",
+    "back":"Zurück"
+  },
+  "info": {
+    "why": {
+      "title": "Warum existiert diese Seite?",
+      "text": {
+        "1": "Diese Seite entstand aus unserer festen Überzeugung, dass eine freie Meinungsbildung die Voraussetzung für eine freie Gesellschaft ist.",
+        "2": "Ob Blasphemie, Hassrede, Kritik oder andere Ansichten, die aus ideologischen Gründen entfernt werden sollen: Sie alle finden hier einen sicheren Ort, einen Safe Space.",
+        "3": "Alle Ansichten sind von Besuchern eingesendet und sollen durch Archivierung zum Denken anregen. Sie repräsentieren nicht die Ansichten der Betreibers.",
+        "4": "Es handelt sich hierbei um ein wissenschaftliches Projekt."
+      }
+    },
+    "how": {
+      "title": "Wie nutze ich die Seite?",
+      "sort": "Sie können Einträge sortieren, filtern, durchsuchen und bewerten indem Sie die Optionen verwenden.",
+      "submit": "Wollen Sie einen neuen Eintrag einsenden, so klicken Sie auf \"Eintrag schreiben\". Alle neuen Einträge werden in regelmäßigen Livestreams besprochen und du wirst benachrichtigt, wenn du eine Email-Adresse hinterlegt hast. Diese wird danach automatisch aus der Datenbank entfernt.",
+      "share": "Außerdem können Sie jeden Eintrag durch direktes anclicken bewerten, teilen und als Screenshot speichern."
+    },
+    "what": {
+      "title": "Was kann ich tun?",
+      "text": "Kümmere dich zunächst um deine mentale und körperliche Gesundheit als Grundlage für eine gute Zukunft.",
+      "syllabus": {
+        "text": "Deswegen solltest du lernen, sowohl undenkbare Ideen zu diskutieren, als auch",
+        "link": "Denkfehler und kognitive Verzerrungen",
+        "misc": "zu meiden."
+      },
+      "contact": {
+        "text": "Falls du Rückmeldungen geben, oder die Entwicklung der Webseite verfolgen möchtest, kannst du mich ",
+        "link": "hier anschreiben"
+      },
+      "support": {
+        "text": "Als Dank für finanzielle Unterstützung des Projekts kann man sich zusätzlich auf der \"Wall of Fame\" verewigen lassen. Weitere Informationen dazu ",
+        "link": "findest du hier"
+      }
+    }
+  },
+  "museum": {
+    "title": "Museum",
+    "hub": {
+      "text": "Lesen, schreiben und bewerten Sie eine wachsende Menge an Einträgen, um auch außerhalb Ihrer Komfortzone fit zu bleiben."
+    }
+  },
+  "library": {
+    "title": "Bibliothek",
+    "hub": {
+      "text": "Die Bibliothek bietet weiterführende Literatur zu allen möglichen Bereichen."
+    }
+  },
+  "syllabus":{
+    "title": "Syllabus",
+    "hub":{
+      "text": "Beschäftigen Sie sich mit logischen Fehlschlüssen, kognitiven Verzerrungen und philosophischen Rasierern um Ihr Denkvermögen weiter zu schulen."
+    }
+  },
+  "media": {
+      "title": "Mediathek",
+      "hub":{
+        "text": "Hier finden Sie alle Videos und Bilder zum Projekt."
+      }
+  }
+}

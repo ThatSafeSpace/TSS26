@@ -1,0 +1,44 @@
+/* Lato Black (900) */
+@font-face {
+  font-family: 'Lato';
+  src: url('/assets/Black/Lato-Black.woff2') format('woff2'),
+       url('/assets/Black/Lato-Black.woff') format('woff');
+  font-weight: 900;
+  font-style: normal;
+}
+
+/* Lato Bold (700) */
+@font-face {
+  font-family: 'Lato';
+  src: url('/assets/Bold/Lato-Bold.woff2') format('woff2'),
+       url('/assets/Bold/Lato-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Lato Light (300) */
+@font-face {
+  font-family: 'Lato';
+  src: url('/assets/Light/Lato-Light.woff2') format('woff2'),
+       url('/assets/Light/Lato-Light.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+}
+
+/* Lato Regular (400) */
+@font-face {
+  font-family: 'Lato';
+  src: url('/assets/Regular/Lato-Regular.woff2') format('woff2'),
+       url('/assets/Regular/Lato-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Lato Thin (100) */
+@font-face {
+  font-family: 'Lato';
+  src: url('/assets/Thin/Lato-Hairline.woff2') format('woff2'),
+       url('/assets/Thin/Lato-Hairline.woff') format('woff');
+  font-weight: 100;
+  font-style: normal;
+}

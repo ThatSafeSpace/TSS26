@@ -1,0 +1,48 @@
+mat-panel-title {
+    display: block;
+    text-align: center;
+    margin-right: unset;
+}
+
+.mat-expansion-panel {
+    background: ghostwhite;
+    color: #22223b;
+    padding-bottom: 1rem;
+}
+
+.mat-expansion-panel:not([class*='mat-elevation-z']) {
+    box-shadow: none;
+}
+.mat-accordion .mat-expansion-panel:first-of-type {
+    border-top-right-radius: unset;
+    border-top-left-radius: unset;
+}
+.mat-expansion-panel-header:not([aria-expanded='false']),
+.mat-expansion-panel-header:hover:not([aria-disabled='true']),
+.mat-expansion-panel:not(.mat-expanded)
+    .mat-expansion-panel-header:hover:not([aria-disabled='true']),
+.mat-expansion-panel-header.mat-expanded:focus {
+    cursor: pointer;
+    background-color: #22223b;
+    border-radius: 4px;
+    height: 48px !important;
+    transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out,
+        border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.mat-expansion-panel-header:not([aria-expanded='false'])
+    mat-panel-title:not([aria-disabled='false']),
+.mat-expansion-panel-header:hover:not([aria-disabled='true'])
+    mat-panel-title:not([aria-disabled='false']),
+.mat-expansion-panel-header:hover:not([aria-disabled='true'])
+    mat-panel-title:not([aria-disabled='false'])
+    .mat-expansion-indicator::after {
+    color: whitesmoke;
+    transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out,
+        border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.mat-expansion-panel-header {
+    border: #4a4e6973 thin solid;
+    border-radius: 4px;
+}
