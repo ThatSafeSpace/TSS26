@@ -1,0 +1,67 @@
+<p>WallOfFame works!</p>
+@if (contentLoaded) {
+<div id="wrapper_template">
+    <div class="card fade-in">
+        <div class="col-xs-12 align-center line-top line-bottom padding-1rem cursor-default">
+            <h4>Wall of Fame</h4>
+        </div>
+
+        <div class="col-xs-12 padding-1rem line-bottom">
+            <p>{{ 'SUPPORTERS_text1' | translate }}</p>
+
+            <p class="margin-none">
+                {{ 'SUPPORTERS_text2' | translate }}
+                <a
+                    class="darklink"
+                    href="https://www.justetf.com/de-en/etf-profile.html?isin=IE00BDVPNG13"
+                    target="_blank"
+                    >A.I. & Robotics ETF (Index: NQINTELN)</a
+                >
+                {{ 'SUPPORTERS_text3' | translate }} (<a
+                    class="darklink"
+                    href="https://de.scalable.capital/einladung/bz7wmn"
+                    target="_blank"
+                    >{{ 'SUPPORTERS_referral' | translate }}</a
+                >){{ 'SUPPORTERS_text4' | translate }}.
+            </p>
+
+            <p></p>
+        </div>
+
+        <div class="col-xs-6 padding-1rem" style="display: flex; justify-content: center">
+            <!-- [ngClass]="status ? 'success' : 'danger'" (click)="showPatrons()"-->
+            <h4 style="user-select: none; cursor: pointer" class="align-icons">
+                <fa-icon [icon]="faAward"></fa-icon>
+                &nbsp;Patrons&nbsp;
+                <fa-icon [icon]="faAward"></fa-icon>
+            </h4>
+        </div>
+        <div class="col-xs-6 padding-1rem" style="display: flex; justify-content: center">
+            <!-- [ngClass]="status ? 'danger' : 'success'" (click)="showDonors()" -->
+            <h4 style="user-select: none; cursor: pointer" class="align-icons">
+                <fa-icon [icon]="faAward"></fa-icon>
+                &nbsp;Donors&nbsp;
+                <fa-icon [icon]="faAward"></fa-icon>
+            </h4>
+        </div>
+
+        <div class="col-xs-12 align-center line-top line-bottom padding-1rem">
+            <button class="btn btn-success" routerLink="/hub">{{ 'back' | translate }}</button>
+        </div>
+    </div>
+
+    <div>
+        @for (supporter of supporters; track supporter.id) {
+        <div class="card fade-in" style="border-bottom: thin;border-bottom-color: #4a4e6973;border-bottom-style: solid;padding: 1rem;">
+            <pre class="phrase padding-1rem testimonial line-bottom">{{ supporter.text }}</pre>
+            <h4 style="text-align: center; display: block" class="align-icons">
+                @if (supporter.method == 'patreon') {<fa-icon [icon]="faPatreon"></fa-icon>}
+                @if (supporter.method == 'paypal') {<fa-icon [icon]="faPaypal"></fa-icon>}
+                @if (supporter.method == 'direct') {<fa-icon [icon]="faHeart"></fa-icon>}
+                &nbsp;{{ supporter.name }}, {{ supporter.amount }}
+            </h4>
+        </div>
+        }
+    </div>
+</div>
+}

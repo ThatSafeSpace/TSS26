@@ -10,6 +10,10 @@ import { Media } from './media/media';
 import { SyllabusRazors } from './syllabus/syllabus_razors/syllabus_razors';
 import { SyllabusBiases } from './syllabus/syllabus_biases/syllabus_biases';
 import { SyllabusFallacies } from './syllabus/syllabus_fallacies/syllabus_fallacies';
+import { Support } from './support/support';
+import { WallOfFame } from './support/WallOfFame/WallOfFame';
+import { Share } from './share/share';
+import { EntryAdd } from './museum/entry/new/entry-add';
 
 export const routes: Routes = [
     { path: '', redirectTo: '/info', pathMatch: 'full' },
@@ -17,12 +21,17 @@ export const routes: Routes = [
     { path: 'impressum', component: Impressum },
     { path: 'dsgvo', component: Dsgvo },
     { path: 'hub', component: Hub },
-    { path: 'museum', component: Museum },
+    { path: 'list', component: Museum },
     { path: 'library', component: Library },
     { path: 'syllabus', component: Syllabus },
     { path: 'fallacies', component: SyllabusFallacies },
     { path: 'biases', component: SyllabusBiases },
     { path: 'razors', component: SyllabusRazors },
     { path: 'media', component: Media },
+    { path: 'support', component: Support },
+    { path: 'wallOfFame', component: WallOfFame },
+    { path: 'share', component: Share },
+    { path: 'new', component: EntryAdd },
+
     // add more routes here
 ];

@@ -29,7 +29,7 @@
                             [icon]="faDonate"
                         ></fa-icon>
                     </a>
-                    <a routerLink="/contact" routerLinkActive="active">
+                    <a routerLink="/share" routerLinkActive="active">
                         <fa-icon [icon]="faSquareShareNodes"></fa-icon>
                     </a>
                 </h4>
@@ -74,10 +74,6 @@
     <app-menu-search *ngIf="menuObject.searchbar"></app-menu-search>
   </div>
 
-  <div id="site-header" *ngIf="router.isActive('/add-entry', true)">
-    <app-menu-add-entry ></app-menu-add-entry>
-  </div>
-
   <div id="site-header" *ngIf="this.router.url.match('\/entry\/[0-9]+')||this.router.url.match('\/list\/[0-9]+')">
     <app-menu-statement></app-menu-statement>
   </div> -->
@@ -90,4 +86,12 @@
       router.isActive('/razors', true)">
     <app-syllabus-menu></app-syllabus-menu>
   </div> -->
+} @if (showMuseum) {
+<div id="site-header">
+    <app-museum-menu></app-museum-menu>
+</div>
+} @if (showEntryAdd) {
+<div id="site-header">
+    <app-museum-entry-add-menu></app-museum-entry-add-menu>
+</div>
 }

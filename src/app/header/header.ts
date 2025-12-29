@@ -14,11 +14,20 @@ import {
     faSquareShareNodes,
 } from '@fortawesome/free-solid-svg-icons';
 import { SyllabusMenu } from '../syllabus/syllabus_menu/syllabus_menu';
+import { MuseumMenu } from '../museum/menu/menu';
+import { MuseumEntryAddMenu } from '../museum/entry/new/menu/menu';
 
 @Component({
     selector: 'app-header',
     standalone: true,
-    imports: [RouterLink, TranslateModule, FontAwesomeModule, SyllabusMenu],
+    imports: [
+        RouterLink,
+        TranslateModule,
+        FontAwesomeModule,
+        SyllabusMenu,
+        MuseumMenu,
+        MuseumEntryAddMenu,
+    ],
     templateUrl: './header.html',
     styleUrl: './header.css',
 })
@@ -41,6 +50,13 @@ export class Header {
         return ['/fallacies', '/biases', '/razors'].some((path) =>
             this.router.isActive(path, this.matchOptions)
         );
+    }
+    get showMuseum() {
+        return ['/list'].some((path) => this.router.isActive(path, this.matchOptions));
+    }
+
+    get showEntryAdd() {
+        return ['/new'].some((path) => this.router.isActive(path, this.matchOptions));
     }
 
     useLanguage(language: string): void {

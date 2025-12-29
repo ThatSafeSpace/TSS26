@@ -1,2 +1,140 @@
-<p>museum works!</p>
-,
+<div class="viewport" id="wrapper_template">
+    @let entries = entries$(); @let totalFiltered = totalFilteredCount$(); @for (entry of entries;
+    track trackById($index, entry); let last = $last) {
+
+    <div
+        class="card fade-in"
+        id="item-{{ entry.id }}"
+        [attr.disabled]="entry.hasBeenRated ? 'disabled' : null"
+    >
+        <a>
+            <div [hidden]="!entry.tags" class="tagsStyling col-12">
+                <i>{{ entry.tags }}</i>
+            </div>
+
+            <div class="padding-1rem line-bottom col-12">
+                <pre class="phrase">{{ entry.phrase }}</pre>
+            </div>
+        </a>
+
+        <div class="row padding-1rem">
+            <div class="dateStyling col-6 cursor-default">
+                <small>{{ entry.date }}</small>
+            </div>
+
+            <div class="votesStyling col-6" (click)="onToggleEntry(entry)">
+                <small style="width: auto" [attr.disabled]="entry.hasBeenRated ? 'disabled' : null">
+                    <b>{{ entry.agreeTotal }} {{ 'eval_nr' | translate }}</b>
+                </small>
+            </div>
+        </div>
+
+        <div class="fade-in cursor-default" [hidden]="!isExpanded(entry.id)">
+            <div>
+                <div class="row">
+                    <div class="col-4 align-center padding-1rem">
+                        <u
+                            ><small>{{ 'agree' | translate }}</small></u
+                        >
+                        <div>
+                            <small>
+                                {{ 'yes' | translate }}: {{ entry.agreeY }}<br />
+                                {{ 'no' | translate }}: {{ entry.agreeN }}
+                            </small>
+                        </div>
+                    </div>
+
+                    <div
+                        style="
+                            border-right: thin #4a4e6973 solid;
+                            border-left: thin #4a4e6973 solid;
+                        "
+                        class="col-4 align-center padding-1rem"
+                    >
+                        <u
+                            ><small>{{ 'offended' | translate }}</small></u
+                        >
+                        <div>
+                            <small>
+                                {{ 'yes' | translate }}: {{ entry.offendedY }}<br />
+                                {{ 'no' | translate }}: {{ entry.offendedN }}
+                            </small>
+                        </div>
+                    </div>
+
+                    <div class="col-4 align-center padding-1rem">
+                        <u
+                            ><small>{{ 'punish' | translate }}</small></u
+                        >
+                        <div>
+                            <small>
+                                {{ 'yes' | translate }}: {{ entry.punishY }}<br />
+                                {{ 'no' | translate }}: {{ entry.punishN }}
+                            </small>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div
+                        style="
+                            border-top: thin #4a4e6973 solid;
+                            padding: 1rem;
+                            border-bottom: thin #4a4e6973 solid;
+                        "
+                        class="col-12 align-center"
+                    >
+                        <u
+                            ><small>{{ 'punishment' | translate }}</small></u
+                        >
+                        <div class="row">
+                            <div class="col-3">
+                                <small>{{ 'fine' | translate }}<br />{{ entry.fine }}</small>
+                            </div>
+                            <div class="col-3">
+                                <small>{{ 'jail' | translate }}<br />{{ entry.jail }}</small>
+                            </div>
+                            <div class="col-3">
+                                <small>{{ 'hurt' | translate }}<br />{{ entry.harm }}</small>
+                            </div>
+                            <div class="col-3">
+                                <small>{{ 'death' | translate }}<br />{{ entry.death }}</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @if (last) {
+    <div class="col-12 vertical-center">
+        @if (entries.length !== totalFiltered) {
+        <div style="cursor: default" class="card fade-in infocard align-center">
+            <p>
+                <i style="margin-bottom: 1rem; cursor: default">
+                    {{
+                        'LIST_infocard'
+                            | translate
+                                : { endsetLength: entries.length, totalLength: totalFiltered }
+                    }}
+                </i>
+            </p>
+            <div class="btn btn-success width-unset" (click)="showFiveMoreEntries()">
+                {{ 'LIST_showMore' | translate }}
+            </div>
+        </div>
+        } @else {
+        <div style="cursor: default" class="card fade-in infocard align-center">
+            <div class="col-12 align-center">
+                <i>{{ 'LIST_null' | translate }}</i>
+            </div>
+        </div>
+        }
+    </div>
+    } }
+    <!-- @if ((entries.length === 0) && !!totalFiltered && !menuService.object.filterNumberValue) {
+    <div class="card infocard fade-in col-12 align-center">
+        <i>{{ 'LIST_null' | translate }}</i>
+    </div>
+    } -->
+</div>
