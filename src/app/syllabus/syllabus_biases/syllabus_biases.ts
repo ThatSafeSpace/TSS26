@@ -5,7 +5,7 @@ import { TranslateModule } from '@ngx-translate/core';
 @Component({
     selector: 'app-syllabus-biases',
     standalone: true,
-    imports: [RouterLink, TranslateModule],
+    imports: [TranslateModule],
     templateUrl: './syllabus_biases.html',
     styleUrls: ['./syllabus_biases.css'],
     changeDetection: ChangeDetectionStrategy.OnPush,

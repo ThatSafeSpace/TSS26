@@ -1,1 +1,113 @@
-ENTRY RATE WORKS
+<!-- Entry Card (always visible) -->
+@if (statement()) {
+<div id="wrapper_template">
+    <div id="screenshot" class="screenshot-container">
+        <div class="card fade-in">
+            @if (statement()?.tags) {
+            <div class="tags-lines">
+                <i>{{ statement()?.tags }}</i>
+            </div>
+            }
+
+            <div class="phrase-lines">
+                <pre class="phrase">{{ statement()?.phrase }}</pre>
+            </div>
+
+            <div class="line-bottom">
+                <div class="left">
+                    <small>{{ statement()?.date }}</small>
+                </div>
+
+                <div class="right">
+                    <small>ID: {{ statement()?.id }}</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ----------------------------- -->
+<!-- CARD WIZARD -->
+<!-- ----------------------------- -->
+
+<!-- Step 1: Agree? -->
+@if (step() === 1) {
+<div class="wizard-card fade-in">
+    <h3>{{ 'agree_question' | translate }}</h3>
+
+    <button class="btn btn-success" (click)="submit('agreeY')">
+        {{ 'yes' | translate }}
+    </button>
+
+    <button class="btn btn-danger" (click)="submit('agreeN')">
+        {{ 'no' | translate }}
+    </button>
+</div>
+}
+
+<!-- Step 2: Offensive? -->
+@if (step() === 2) {
+<div class="wizard-card fade-in">
+    <h3>{{ 'offended_question' | translate }}</h3>
+
+    <button class="btn btn-success" (click)="submit('offendedY')">
+        {{ 'yes' | translate }}
+    </button>
+
+    <button class="btn btn-danger" (click)="submit('offendedN')">
+        {{ 'no' | translate }}
+    </button>
+</div>
+}
+
+<!-- Step 3: Punish? -->
+@if (step() === 3) {
+<div class="wizard-card fade-in">
+    <h3>{{ 'punish_question' | translate }}</h3>
+
+    <button class="btn btn-warning" (click)="submit('punishY')">
+        {{ 'yes' | translate }}
+    </button>
+
+    <button class="btn btn-danger" (click)="submit('punishN')">
+        {{ 'no' | translate }}
+    </button>
+</div>
+}
+
+<!-- Step 4: Which punishment? -->
+@if (step() === 4 && voteForPunishment()) {
+<div class="wizard-card fade-in">
+    <h3>{{ 'punishment_type' | translate }}</h3>
+
+    <button class="btn btn-primary" (click)="submit('fine')">
+        {{ 'fine' | translate }}
+    </button>
+
+    <button class="btn btn-warning" (click)="submit('jail')">
+        {{ 'jail' | translate }}
+    </button>
+
+    <button class="btn btn-danger" (click)="submit('harm')">
+        {{ 'harm' | translate }}
+    </button>
+
+    <button class="btn btn-dark" (click)="submit('death')">
+        {{ 'death' | translate }}
+    </button>
+</div>
+}
+
+<!-- Step 5: Results -->
+@if (step() === 5) {
+<div class="wizard-card fade-in">
+    <h3>{{ 'results' | translate }}</h3>
+
+    <p>Agree: {{ statement()?.agreeY }} / {{ statement()?.agreeN }}</p>
+    <p>Offended: {{ statement()?.offendedY }} / {{ statement()?.offendedN }}</p>
+    <p>Punish: {{ statement()?.punishY }} / {{ statement()?.punishN }}</p>
+
+    <button class="btn btn-secondary mt-3" (click)="goBack()">
+        {{ 'back' | translate }}
+    </button>
+</div>
+} }

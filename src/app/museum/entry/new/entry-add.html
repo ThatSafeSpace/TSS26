@@ -1,1 +1,165 @@
-ENTRY ADD WORKS
+<div id="wrapper_template">
+    <!-- FORM CARD -->
+    @if (!showThanks()) {
+    <div class="card fade-in">
+        <!-- RULES -->
+        @if (showRules()) {
+        <div class="fade-in">
+            <div class="line-top line-bottom padding-1rem align-center">
+                <h4>
+                    <b>{{ 'rules3' | translate }}</b>
+                </h4>
+            </div>
+
+            <p class="line-bottom padding-1rem margin-none">1) {{ 'rules4' | translate }}</p>
+            <p class="line-bottom padding-1rem margin-none">2) {{ 'rules5' | translate }}</p>
+
+            <div class="line-bottom padding-1rem margin-none">
+                <p>3) {{ 'rules10' | translate }}</p>
+                <ul>
+                    <li>{{ 'rules6' | translate }}</li>
+                    <li>{{ 'rules9' | translate }}</li>
+                    <li>{{ 'rules7' | translate }}</li>
+                    <li>{{ 'rules11' | translate }}</li>
+                    <li>{{ 'rules12' | translate }}</li>
+                </ul>
+            </div>
+
+            <div class="col-xs-12 align-center line-bottom padding-1rem">
+                <div class="btn btn-success" (click)="toggleRules()">
+                    {{ 'back' | translate }}
+                </div>
+            </div>
+        </div>
+        }
+
+        <!-- NEW ENTRY FORM -->
+        @if (!showRules()) {
+        <form [formGroup]="form" (ngSubmit)="register()" class="form form-register fade-in">
+            <!-- RULES BUTTON -->
+            <div class="line-top padding-1rem">
+                <label class="btn btn-success width-unset" (click)="toggleRules()">
+                    {{ 'rules1' | translate }} {{ 'rules2' | translate }}
+                </label>
+            </div>
+
+            <!-- EMAIL -->
+            <div class="line-top padding-1rem">
+                <div class="input-group">
+                    <div class="input-group-prepend">
+                        <div class="input-group-text">
+                            <fa-icon [icon]="faAt"></fa-icon>
+                        </div>
+                    </div>
+                    <input
+                        class="form-control"
+                        formControlName="email"
+                        type="email"
+                        placeholder="{{ 'newEntry-email' | translate }}"
+                    />
+                </div>
+            </div>
+
+            <!-- TAGS -->
+            <div class="line-top padding-1rem">
+                <div class="input-group">
+                    <div class="input-group-prepend">
+                        <div class="input-group-text">
+                            <fa-icon [icon]="faHashtag"></fa-icon>
+                        </div>
+                    </div>
+                    <input
+                        class="form-control"
+                        formControlName="tags"
+                        placeholder="{{ 'newEntry-tags' | translate }}"
+                    />
+                </div>
+            </div>
+
+            <!-- TEXT -->
+            <div class="line-top padding-1rem">
+                <div class="input-group">
+                    <div class="input-group-prepend">
+                        <div class="input-group-text">
+                            <fa-icon [icon]="faPen"></fa-icon>
+                        </div>
+                    </div>
+
+                    <textarea
+                        rows="6"
+                        class="form-control"
+                        formControlName="text"
+                        placeholder="{{ 'newEntry-text' | translate }}"
+                        (input)="
+                            textarea.style.height = 'auto';
+                            textarea.style.height = textarea.scrollHeight + 'px'
+                        "
+                        #textarea
+                    ></textarea>
+                </div>
+                <span
+                    ><i>{{ textarea.value.length }}</i></span
+                >
+            </div>
+
+            <!-- LANGUAGE -->
+            <div class="line-top padding-1rem">
+                <p>{{ 'selectLanguage' | translate }}:</p>
+
+                <div class="col-xs-6 align-center padding-1rem">
+                    <input id="english" type="radio" value="english" formControlName="language" />
+                    <label class="btn btn-success" for="english">{{
+                        'primaryLanguage' | translate
+                    }}</label>
+                </div>
+
+                <div class="col-xs-6 align-center padding-1rem">
+                    <input id="german" type="radio" value="german" formControlName="language" />
+                    <label class="btn btn-success" for="german">{{
+                        'secondLanguage' | translate
+                    }}</label>
+                </div>
+            </div>
+
+            <!-- SUBMIT -->
+            <div class="col-xs-12 line-top line-bottom padding-1rem align-center">
+                <button class="btn btn-success" type="submit" [disabled]="form.invalid">
+                    {{ 'addEntry' | translate }}
+                </button>
+            </div>
+        </form>
+        }
+    </div>
+    }
+
+    <!-- THANK YOU CARD -->
+    @if (showThanks()) {
+    <div class="card fade-in">
+        <div class="col-xs-12 line-top line-bottom padding-1rem align-center">
+            <h4>{{ 'thanksCard-title' | translate }}</h4>
+        </div>
+
+        <div class="col-xs-12 padding-1rem">
+            <p>{{ 'thanksCard-text-one' | translate }}</p>
+            <p class="margin-none">{{ 'thanksCard-text-two' | translate }}</p>
+        </div>
+
+        <div class="col-xs-12 line-top line-bottom padding-1rem align-center">
+            <a class="col-xs-6">
+                <div class="btn btn-success" routerLink="/contact">Social Media</div>
+            </a>
+            <a class="col-xs-6">
+                <div class="btn btn-success" routerLink="/support">{{ 'donate' | translate }}</div>
+            </a>
+        </div>
+
+        <div class="col-xs-12 padding-1rem">
+            <p class="align-center margin-none">{{ 'thanksCard-end' | translate }}</p>
+        </div>
+
+        <div class="col-xs-12 align-center line-top line-bottom padding-1rem">
+            <div class="btn btn-success" routerLink="/list">{{ 'back' | translate }}</div>
+        </div>
+    </div>
+    }
+</div>

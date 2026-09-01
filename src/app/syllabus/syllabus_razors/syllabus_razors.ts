@@ -6,7 +6,7 @@ import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 @Component({
     selector: 'app-syllabus-razors',
     standalone: true,
-    imports: [RouterLink, TranslateModule, FontAwesomeModule],
+    imports: [TranslateModule, FontAwesomeModule],
     templateUrl: './syllabus_razors.html',
     styleUrls: ['./syllabus_razors.css'],
     changeDetection: ChangeDetectionStrategy.OnPush,

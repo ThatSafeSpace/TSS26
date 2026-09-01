@@ -10,7 +10,7 @@ import { CommonModule } from '@angular/common';
 @Component({
     selector: 'app-share',
     standalone: true,
-    imports: [RouterLink, TranslateModule, FontAwesomeModule, CommonModule],
+    imports: [TranslateModule, FontAwesomeModule, CommonModule],
     templateUrl: './share.html',
     styleUrls: ['./share.css'],
     changeDetection: ChangeDetectionStrategy.OnPush,

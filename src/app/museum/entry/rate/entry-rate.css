@@ -1,0 +1,127 @@
+/* ---------------------------------------------
+   Layout
+--------------------------------------------- */
+
+#wrapper_template {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.screenshot-container {
+    max-width: 600px;
+    width: 100%;
+}
+
+/* ---------------------------------------------
+   Wizard Cards
+--------------------------------------------- */
+
+.wizard-card {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2rem;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+.wizard-card h3 {
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+/* ---------------------------------------------
+   Buttons
+--------------------------------------------- */
+
+.wizard-card button {
+    display: block;
+    width: 100%;
+    margin-bottom: 1rem;
+    padding: 0.9rem 1.2rem;
+    font-size: 1.1rem;
+    border-radius: 8px;
+}
+
+.wizard-card button:last-child {
+    margin-bottom: 0;
+}
+
+.btn-secondary {
+    width: auto;
+    margin-top: 1rem;
+}
+
+/* ---------------------------------------------
+   Fade-in Animation
+--------------------------------------------- */
+
+.fade-in {
+    animation: fadeIn 0.25s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ---------------------------------------------
+   Entry Card (the screenshot area)
+--------------------------------------------- */
+
+.card {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.tags-lines {
+    margin-bottom: 1rem;
+    font-style: italic;
+    opacity: 0.8;
+}
+
+.phrase-lines {
+    margin: 1.5rem 0;
+}
+
+.phrase {
+    white-space: pre-wrap;
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+.line-bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+    opacity: 0.7;
+}
+
+/* ---------------------------------------------
+   Mobile adjustments
+--------------------------------------------- */
+
+@media (max-width: 480px) {
+    .wizard-card {
+        padding: 1.5rem;
+    }
+
+    .wizard-card button {
+        font-size: 1rem;
+        padding: 0.8rem 1rem;
+    }
+
+    .phrase {
+        font-size: 1.1rem;
+    }
+}

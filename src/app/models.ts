@@ -8,6 +8,13 @@ export interface Entry {
     hasBeenRated: boolean;
 }
 
+export interface NewEntry {
+    email: string | null;
+    tags: string | null;
+    text: string | null;
+    language: string | null;
+}
+
 export interface Statement {
     agreeN: number;
     agreeY: number;

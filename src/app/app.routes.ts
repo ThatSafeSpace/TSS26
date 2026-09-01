@@ -13,7 +13,9 @@ import { SyllabusFallacies } from './syllabus/syllabus_fallacies/syllabus_fallac
 import { Support } from './support/support';
 import { WallOfFame } from './support/WallOfFame/WallOfFame';
 import { Share } from './share/share';
-import { EntryAdd } from './museum/entry/new/entry-add';
+import { MuseumEntryAdd } from './museum/entry/new/entry-add';
+import { MuseumEntryRate } from './museum/entry/rate/entry-rate';
+import { entryResolver } from './museum/entry/entry-resolver';
 
 export const routes: Routes = [
     { path: '', redirectTo: '/info', pathMatch: 'full' },
@@ -22,6 +24,10 @@ export const routes: Routes = [
     { path: 'dsgvo', component: Dsgvo },
     { path: 'hub', component: Hub },
     { path: 'list', component: Museum },
+
+    // Museum detail view
+    { path: 'entry/:id', component: MuseumEntryRate, resolve: { entry: entryResolver } },
+
     { path: 'library', component: Library },
     { path: 'syllabus', component: Syllabus },
     { path: 'fallacies', component: SyllabusFallacies },
@@ -31,7 +37,7 @@ export const routes: Routes = [
     { path: 'support', component: Support },
     { path: 'wallOfFame', component: WallOfFame },
     { path: 'share', component: Share },
-    { path: 'new', component: EntryAdd },
+    { path: 'new', component: MuseumEntryAdd },
 
     // add more routes here
 ];

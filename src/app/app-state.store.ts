@@ -12,6 +12,7 @@ export class AppStateStore {
     allEntries = signal<Statement[] | null>(null);
     ratedEntries = signal<number[]>([]);
     currentID = signal<number | null>(null);
+    currentEntry = signal<Statement | null>(null);
     startVoting = signal(false);
 
     // Sorting

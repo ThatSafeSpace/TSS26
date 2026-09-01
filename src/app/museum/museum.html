@@ -7,7 +7,7 @@
         id="item-{{ entry.id }}"
         [attr.disabled]="entry.hasBeenRated ? 'disabled' : null"
     >
-        <a>
+        <a [routerLink]="['../entry', entry.id]">
             <div [hidden]="!entry.tags" class="tagsStyling col-12">
                 <i>{{ entry.tags }}</i>
             </div>

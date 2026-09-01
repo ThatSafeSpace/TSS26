@@ -12,11 +12,12 @@ import { MuseumStore } from './museum.store';
 import { AppStateStore } from '../app-state.store';
 import { MuseumMenuMachine } from './menu/museum-menu.machine';
 import { MuseumMenuData } from './menu/museum-menu.data';
+import { RouterLink } from '@angular/router';
 
 @Component({
     selector: 'app-museum',
     standalone: true,
-    imports: [TranslateModule, CommonModule],
+    imports: [RouterLink, TranslateModule, CommonModule],
     templateUrl: './museum.html',
     styleUrls: ['./museum.css'],
     changeDetection: ChangeDetectionStrategy.OnPush,

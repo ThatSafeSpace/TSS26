@@ -1,0 +1,23 @@
+<div class="container col-sm-offset-3 col-sm-6 padding-1rem fade-in align-center">
+    <button style="width: unset" class="btn btn-success mr-3" routerLink="/list">
+        <fa-icon [icon]="faChevronLeft"></fa-icon>
+    </button>
+    <button
+        class="btn btn-success width-unset mr-3"
+        (click)="clipboardService.copyCurrentEntry(); textCopied = true"
+    >
+        <span>{{ 'copy' | translate }}</span>
+        @if(textCopied){
+        <fa-icon class="ml-3" [icon]="faCheck"></fa-icon>
+        }
+    </button>
+    <button
+        class="btn btn-success width-unset"
+        (click)="screenshot.takeScreenshot(globals.currentID()); screenshotTaken = true"
+    >
+        <span>{{ 'screenshot' | translate }}</span>
+        @if(screenshotTaken){
+        <fa-icon class="ml-3" [icon]="faCheck"></fa-icon>
+        }
+    </button>
+</div>

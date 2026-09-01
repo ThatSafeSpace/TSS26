@@ -1,7 +1,7 @@
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
-import { Entry, Statement } from './models';
+import { Entry, NewEntry, Statement } from './models';
 
 @Injectable({
     providedIn: 'root',
@@ -23,19 +23,27 @@ export class ApiService {
     }
 
     getSpecificEntry(id: number): Observable<Statement> {
-        return this.http.post<Statement>(`${this.API}/specificPhrase.php`, { id });
+        return this.http.post<Statement>(`${this.API}/specificPhrase.php`, id, {
+            responseType: 'json' as const,
+        });
     }
 
-    postNewEntry(entry: Entry): Observable<any> {
-        return this.http.post(`${this.API}/postNewEntry.php`, entry);
+    postNewEntry(entry: NewEntry): Observable<any> {
+        return this.http.post(`${this.API}/postNewEntry.php`, entry, {
+            responseType: 'json' as const,
+        });
     }
 
     putVoteOnID(payload: any): Observable<any> {
-        return this.http.put(`${this.API}/putVoteOnID.php`, payload);
+        return this.http.put(`${this.API}/putVoteOnID.php`, payload, {
+            responseType: 'json' as const,
+        });
     }
 
-    sendNewEntryNotificationMail(entry: Entry): Observable<any> {
-        return this.http.post(`${this.API}/sendNewEntryNotificationMail.php`, entry);
+    sendNewEntryNotificationMail(entry: NewEntry): Observable<any> {
+        return this.http.post(`${this.API}/sendNewEntryNotificationMail.php`, entry, {
+            responseType: 'json' as const,
+        });
     }
 
     // Mediathek
