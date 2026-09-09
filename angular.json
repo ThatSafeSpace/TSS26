@@ -72,6 +72,9 @@
                             "buildTarget": "tss26:build:development"
                         }
                     },
+                    "options": {
+                        "allowedHosts": ["all"]
+                    },
                     "defaultConfiguration": "development"
                 },
                 "test": {

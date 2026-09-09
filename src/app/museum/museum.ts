@@ -36,9 +36,9 @@ export class Museum implements OnInit, AfterViewInit {
     constructor(
         private vps: ViewportScroller,
         private museumStore: MuseumStore,
-        private state: AppStateStore,
+        public state: AppStateStore,
         public menuMachine: MuseumMenuMachine,
-        public menuData: MuseumMenuData
+        public menuData: MuseumMenuData,
     ) {
         this.entries$ = this.museumStore.visibleEntries;
         this.totalFilteredCount$ = this.museumStore.totalFilteredCount;

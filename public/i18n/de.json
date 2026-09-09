@@ -1,67 +1,103 @@
 {
-  "demo": {
-    "title": "BBBBBBBBBbbbbb"
-  },
-  "navigation": {
-    "enter": "Seite betreten",
-    "back":"Zurück"
-  },
-  "info": {
-    "why": {
-      "title": "Warum existiert diese Seite?",
-      "text": {
-        "1": "Diese Seite entstand aus unserer festen Überzeugung, dass eine freie Meinungsbildung die Voraussetzung für eine freie Gesellschaft ist.",
-        "2": "Ob Blasphemie, Hassrede, Kritik oder andere Ansichten, die aus ideologischen Gründen entfernt werden sollen: Sie alle finden hier einen sicheren Ort, einen Safe Space.",
-        "3": "Alle Ansichten sind von Besuchern eingesendet und sollen durch Archivierung zum Denken anregen. Sie repräsentieren nicht die Ansichten der Betreibers.",
-        "4": "Es handelt sich hierbei um ein wissenschaftliches Projekt."
-      }
+    "demo": {
+        "title": "BBBBBBBBBbbbbb"
     },
-    "how": {
-      "title": "Wie nutze ich die Seite?",
-      "sort": "Sie können Einträge sortieren, filtern, durchsuchen und bewerten indem Sie die Optionen verwenden.",
-      "submit": "Wollen Sie einen neuen Eintrag einsenden, so klicken Sie auf \"Eintrag schreiben\". Alle neuen Einträge werden in regelmäßigen Livestreams besprochen und du wirst benachrichtigt, wenn du eine Email-Adresse hinterlegt hast. Diese wird danach automatisch aus der Datenbank entfernt.",
-      "share": "Außerdem können Sie jeden Eintrag durch direktes anclicken bewerten, teilen und als Screenshot speichern."
+    "navigation": {
+        "enter": "Seite betreten",
+        "back": "Zurück"
     },
-    "what": {
-      "title": "Was kann ich tun?",
-      "text": "Kümmere dich zunächst um deine mentale und körperliche Gesundheit als Grundlage für eine gute Zukunft.",
-      "syllabus": {
-        "text": "Deswegen solltest du lernen, sowohl undenkbare Ideen zu diskutieren, als auch",
-        "link": "Denkfehler und kognitive Verzerrungen",
-        "misc": "zu meiden."
-      },
-      "contact": {
-        "text": "Falls du Rückmeldungen geben, oder die Entwicklung der Webseite verfolgen möchtest, kannst du mich ",
-        "link": "hier anschreiben"
-      },
-      "support": {
-        "text": "Als Dank für finanzielle Unterstützung des Projekts kann man sich zusätzlich auf der \"Wall of Fame\" verewigen lassen. Weitere Informationen dazu ",
-        "link": "findest du hier"
-      }
+    "info": {
+        "why": {
+            "title": "Warum existiert diese Seite?",
+            "text": {
+                "1": "Diese Seite entstand aus unserer festen Überzeugung, dass eine freie Meinungsbildung die Voraussetzung für eine freie Gesellschaft ist.",
+                "2": "Ob Blasphemie, Hassrede, Kritik oder andere Ansichten, die aus ideologischen Gründen entfernt werden sollen: Sie alle finden hier einen sicheren Ort, einen Safe Space.",
+                "3": "Alle Ansichten sind von Besuchern eingesendet und sollen durch Archivierung zum Denken anregen. Sie repräsentieren nicht die Ansichten der Betreibers.",
+                "4": "Es handelt sich hierbei um ein wissenschaftliches Projekt."
+            }
+        },
+        "how": {
+            "title": "Wie nutze ich die Seite?",
+            "sort": "Sie können Einträge sortieren, filtern, durchsuchen und bewerten indem Sie die Optionen verwenden.",
+            "submit": "Wollen Sie einen neuen Eintrag einsenden, so klicken Sie auf \"Eintrag schreiben\". Alle neuen Einträge werden in regelmäßigen Livestreams besprochen und du wirst benachrichtigt, wenn du eine Email-Adresse hinterlegt hast. Diese wird danach automatisch aus der Datenbank entfernt.",
+            "share": "Außerdem können Sie jeden Eintrag durch direktes anclicken bewerten, teilen und als Screenshot speichern."
+        },
+        "what": {
+            "title": "Was kann ich tun?",
+            "text": "Kümmere dich zunächst um deine mentale und körperliche Gesundheit als Grundlage für eine gute Zukunft.",
+            "syllabus": {
+                "text": "Deswegen solltest du lernen, sowohl undenkbare Ideen zu diskutieren, als auch",
+                "link": "Denkfehler und kognitive Verzerrungen",
+                "misc": "zu meiden."
+            },
+            "contact": {
+                "text": "Falls du Rückmeldungen geben, oder die Entwicklung der Webseite verfolgen möchtest, kannst du mich ",
+                "link": "hier anschreiben"
+            },
+            "support": {
+                "text": "Als Dank für finanzielle Unterstützung des Projekts kann man sich zusätzlich auf der \"Wall of Fame\" verewigen lassen. Weitere Informationen dazu ",
+                "link": "findest du hier"
+            }
+        }
+    },
+    "museum": {
+        "title": "Museum",
+        "hub": {
+            "text": "Lesen, schreiben und bewerten Sie eine wachsende Menge an Einträgen, um auch außerhalb Ihrer Komfortzone fit zu bleiben."
+        }
+    },
+    "library": {
+        "title": "Bibliothek",
+        "hub": {
+            "text": "Die Bibliothek bietet weiterführende Literatur zu allen möglichen Bereichen."
+        }
+    },
+    "syllabus": {
+        "title": "Syllabus",
+        "hub": {
+            "text": "Beschäftigen Sie sich mit logischen Fehlschlüssen, kognitiven Verzerrungen und philosophischen Rasierern um Ihr Denkvermögen weiter zu schulen."
+        },
+        "text1": "Hier können Sie sich über mögliche Fehler und Fallstricke im alltäglichen Denken informieren, denn Denken ist eine Fertigkeit wie jede andere und erfordert Training.",
+        "text2": "Aufgrund evolutionärer Einflüsse auf das Gehirn hat der Mensch zwar logisches Denken geerbt, ist aber dennoch anfällig für Fehler.",
+        "text3": "Dieser Syllabus macht Ihnen diese Tatsache bewusst und gibt Ihnen stufenweise Werkzeuge an die Hand, um Ihre kognitiven Fähigkeiten zu verbessern.",
+        "text4": "Wenn du einen ersten grundlegenden Überblick über Trugschlüsse, Verzerrungen und philosophische Rasierklingen erhalten möchtest, kannst du die Begrifflichkeiten in den folgenden drei Bereichen näher kennenlernen.",
+        "text5": "Weitere Beispiele für Trugschlüsse finden Sie auf \"YourLogicalFallacy.com\", mit dessen Erkundung Sie durch die Auswahl einer der unten angegebenen Sprachen beginnen können.",
+        "text6": "Der englische \"Cognitive Bias Codex\" beinhaltet 150 weitere Trugschlüsse und Verzerrungen aus vier Bereichen der Kognition.",
+        "fallacies": "Trugschlüsse",
+        "biases": "Verzerrungen",
+        "razors": "Rasierer",
+        "noviceTitle": "Ebene 1: Einsteiger",
+        "advancedTitle": "Ebene 2: Fortgeschritten",
+        "expertTitle": "Ebene 3: Experte"
+    },
+    "media": {
+        "title": "Mediathek",
+        "hub": {
+            "text": "Hier finden Sie alle Videos und Bilder zum Projekt."
+        }
+    },
+    "menu": {
+        "options": "Optionen",
+        "writeEntry": "Eintrag schreiben",
+        "search": "Suche",
+        "back": "Zurück",
+        "filter": "Filtern",
+        "sort": "Sortieren",
+        "randomize": "Randomize",
+        "language": "Sprache",
+        "amount": "Anzahl",
+        "clearFilter": "Clear Filter",
+        "showAll": "Show All",
+        "clearSort": "Clear Sort",
+        "searchPlaceholder": "Search entries..."
+    },
+    "sort": {
+        "date": "Datum",
+        "length": "Länge",
+        "votes": "Stimmen"
+    },
+    "lang": {
+        "de": "German",
+        "en": "English"
     }
-  },
-  "museum": {
-    "title": "Museum",
-    "hub": {
-      "text": "Lesen, schreiben und bewerten Sie eine wachsende Menge an Einträgen, um auch außerhalb Ihrer Komfortzone fit zu bleiben."
-    }
-  },
-  "library": {
-    "title": "Bibliothek",
-    "hub": {
-      "text": "Die Bibliothek bietet weiterführende Literatur zu allen möglichen Bereichen."
-    }
-  },
-  "syllabus":{
-    "title": "Syllabus",
-    "hub":{
-      "text": "Beschäftigen Sie sich mit logischen Fehlschlüssen, kognitiven Verzerrungen und philosophischen Rasierern um Ihr Denkvermögen weiter zu schulen."
-    }
-  },
-  "media": {
-      "title": "Mediathek",
-      "hub":{
-        "text": "Hier finden Sie alle Videos und Bilder zum Projekt."
-      }
-  }
 }

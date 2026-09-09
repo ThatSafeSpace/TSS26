@@ -1,64 +1,68 @@
 <header class="py-2 border-bottom">
     <!-- Upper menu (default view) -->
     @if (showUpperLanguageMenu) {
-    <div class="container fade-in">
-        <div class="row align-items-center">
-            <!-- Left: Language button -->
-            <div class="col-3 text-center" (click)="toggleLanguageSettings()">
-                <h4 class="m-0">
-                    <fa-icon [icon]="faLanguage"></fa-icon>
-                </h4>
-            </div>
+        <div class="container fade-in">
+            <div class="row align-items-center">
+                <!-- Left: Language button -->
+                <div class="col-3 text-center" (click)="toggleLanguageSettings()">
+                    <h4 class="m-0">
+                        <fa-icon [icon]="faLanguage"></fa-icon>
+                    </h4>
+                </div>
 
-            <!-- Center: Logo -->
-            <div class="col-6 text-center p-0">
-                <a routerLink="/" routerLinkActive="active">
-                    <h4 id="logo" class="m-0">ThatSafeSpace²</h4>
-                </a>
-            </div>
+                <!-- Center: Logo -->
+                <div class="col-6 text-center p-0">
+                    <a routerLink="/" routerLinkActive="active">
+                        <h4 id="logo" class="m-0">ThatSafeSpace²</h4>
+                    </a>
+                </div>
 
-            <!-- Right: Icons -->
-            <div class="col-3 text-center">
-                <h4 class="m-0">
-                    <a routerLink="/support" routerLinkActive="active" class="me-2">
-                        <fa-icon
-                            class="mr-2"
-                            title="{{ 'donate' | translate }}"
-                            alt="donate"
-                            id="logo"
-                            [icon]="faDonate"
-                        ></fa-icon>
-                    </a>
-                    <a routerLink="/share" routerLinkActive="active">
-                        <fa-icon [icon]="faSquareShareNodes"></fa-icon>
-                    </a>
-                </h4>
+                <!-- Right: Icons -->
+                <div class="col-3 text-center">
+                    <h4 class="m-0">
+                        <a routerLink="/support" routerLinkActive="active" class="me-2">
+                            <fa-icon
+                                class="mr-2"
+                                title="{{ 'donate' | translate }}"
+                                alt="donate"
+                                id="logo"
+                                [icon]="faDonate"
+                            ></fa-icon>
+                        </a>
+                        <a routerLink="/share" routerLinkActive="active">
+                            <fa-icon id="logo" [icon]="faSquareShareNodes"> </fa-icon>
+                        </a>
+                    </h4>
+                </div>
             </div>
         </div>
-    </div>
     }
 
     <!-- Language selection menu -->
     @if (languageSelection) {
-    <div class="container fade-in">
-        <div class="row align-items-center">
-            <!-- Back button -->
-            <div class="col-3 text-center" (click)="toggleLanguageSettings()">
-                <h4 class="m-0">
-                    <fa-icon [icon]="faChevronLeft"></fa-icon>
-                </h4>
-            </div>
+        <div class="container fade-in">
+            <div class="row align-items-center">
+                <!-- Back button -->
+                <div class="col-3 text-center" (click)="toggleLanguageSettings()">
+                    <h4 class="m-0">
+                        <fa-icon [icon]="faChevronLeft"></fa-icon>
+                    </h4>
+                </div>
 
-            <!-- Language options -->
-            <div class="col-6 d-flex justify-content-around">
-                <h4 class="text-decoration-underline m-0" (click)="useLanguage('en')">english</h4>
-                <h4 class="text-decoration-underline m-0" (click)="useLanguage('de')">deutsch</h4>
-            </div>
+                <!-- Language options -->
+                <div class="col-6 d-flex justify-content-around">
+                    <h4 class="text-decoration-underline m-0" (click)="useLanguage('en')">
+                        english
+                    </h4>
+                    <h4 class="text-decoration-underline m-0" (click)="useLanguage('de')">
+                        deutsch
+                    </h4>
+                </div>
 
-            <!-- Empty right column -->
-            <div class="col-3"></div>
+                <!-- Empty right column -->
+                <div class="col-3"></div>
+            </div>
         </div>
-    </div>
     }
 </header>
 
@@ -78,24 +82,27 @@
     <app-menu-statement></app-menu-statement>
   </div> -->
 @if (showSyllabus) {
-<div id="site-header">
-    <app-syllabus-menu></app-syllabus-menu>
-</div>
-<!-- <div id="site-header" *ngIf="router.isActive('/fallacies', true)||
+    <div id="site-header">
+        <app-syllabus-menu></app-syllabus-menu>
+    </div>
+    <!-- <div id="site-header" *ngIf="router.isActive('/fallacies', true)||
       router.isActive('/biases', true)||
       router.isActive('/razors', true)">
     <app-syllabus-menu></app-syllabus-menu>
   </div> -->
-} @if (showMuseum) {
-<div id="site-header">
-    <app-museum-menu></app-museum-menu>
-</div>
-} @if (showEntryAdd) {
-<div id="site-header">
-    <app-museum-entry-add-menu></app-museum-entry-add-menu>
-</div>
-} @if (showEntryRate()) {
-<div id="site-header">
-    <app-museum-entry-rate-menu></app-museum-entry-rate-menu>
-</div>
+}
+@if (showMuseum) {
+    <div id="site-header">
+        <app-museum-menu></app-museum-menu>
+    </div>
+}
+@if (showEntryAdd) {
+    <div id="site-header">
+        <app-museum-entry-add-menu></app-museum-entry-add-menu>
+    </div>
+}
+@if (showEntryRate()) {
+    <div id="site-header">
+        <app-museum-entry-rate-menu></app-museum-entry-rate-menu>
+    </div>
 }

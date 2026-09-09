@@ -4,7 +4,7 @@
   },
   "navigation": {
     "enter": "Enter Site",
-    "back":"Back"
+    "back": "Back"
   },
   "info": {
     "why": {
@@ -25,7 +25,7 @@
     "what": {
       "title": "What can I do to help?",
       "text": "Firstly, make sure to properly care for your own mental as well as physical wellbeing.",
-      "syllabus":{
+      "syllabus": {
         "text": "To do that right you should debate unthinkable ideas avoiding common",
         "link": "fallacies and biases.",
         "misc": ""
@@ -52,16 +52,56 @@
       "text": "The library contains further reading on all kinds of subjects."
     }
   },
-  "syllabus":{
-    "title": "Syllabus",
-    "hub":{
-      "text": "Study logical fallacies, cognitive biases, and philosophical razors to continuously train your thinking skills."
-    }
+  "syllabus": {
+      "title": "Syllabus",
+      "hub": {
+          "text": "Study logical fallacies, cognitive biases, and philosophical razors to continuously train your thinking skills."
+      },
+      "text1": "Here you can learn about possible mistakes and pitfalls in day to day thought patterns, because thought is a skill like any other and requires training.",
+      "text2": "Due to evolutionary effects on the brain, humans have inherited logical reasoning, but are still prone to errors.",
+      "text3": "This Syllabus will make you aware of that fact and give yout tools to gradually improve your cognitive ability.",
+      "text4": "If you would like to get a basic first impression of fallacies, cognitive biases, and philosophical razors, you can learn more about the terminology in the three following  sections.",
+      "text5": "More examples of fallacies can be found at \"YourLogicalFallacy.com\", which you can start exploring by selecting one of the languages below.",
+      "text6": "The english \"Cognitive Bias Codex\" includes 150 additional fallacies and biases from four areas of cognition.",
+
+      "noviceTitle": "Level 1: Novice",
+      "advancedTitle": "Level 2: Advanced",
+      "expertTitle": "Level 3: Expert",
+      "fallacies": "Fallacies",
+      "biases": "Biases",
+      "razors": "Razors"
   },
   "media": {
-      "title": "Media",
-      "hub":{
-        "text": "Here you can find all videos and pictures related to the project."
-      }
+    "title": "Media",
+    "hub": {
+      "text": "Here you can find all videos and pictures related to the project."
+    }
+  },
+
+  "menu": {
+    "options": "Options",
+    "writeEntry": "Write Entry",
+    "search": "Search",
+    "back": "Back",
+    "filter": "Filter",
+    "sort": "Sort",
+    "randomize": "Randomize",
+    "language": "Language",
+    "amount": "Amount",
+    "clearFilter": "Clear Filter",
+    "showAll": "Show All",
+    "clearSort": "Clear Sort",
+    "searchPlaceholder": "Search entries..."
+  },
+
+  "sort": {
+    "date": "Date",
+    "length": "Length",
+    "votes": "Votes"
+  },
+
+  "lang": {
+    "de": "German",
+    "en": "English"
   }
 }

@@ -51,6 +51,13 @@ input:-webkit-autofill:active {
 }
 
 /*#1: The Header in app.component.css */
+header {
+    background-color: #22223b;
+    color: whitesmoke;
+    width: 100%;
+    z-index: 1;
+    /*box-shadow: 0 1px 3px rgba(0, 0, 0, .12), 0 1px 2px rgba(0, 0, 0, .24);*/
+}
 
 /*#2: The Background*/
 body {
@@ -73,7 +80,9 @@ body {
 .btn-success:not(:disabled):not(.disabled).active:focus,
 .btn-success:not(:disabled):not(.disabled):active:focus,
 .show > .btn-success.dropdown-toggle:focus {
-    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.4), 0 6px 20px 0 rgba(0, 0, 0, 0.38);
+    box-shadow:
+        0 4px 8px 0 rgba(0, 0, 0, 0.4),
+        0 6px 20px 0 rgba(0, 0, 0, 0.38);
     background-color: #22223b;
     color: ghostwhite;
     border-color: ghostwhite;
@@ -98,7 +107,9 @@ body {
 
 input[type='radio']:hover + label,
 input[type='radio']:checked + label {
-    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.4), 0 6px 20px 0 rgba(0, 0, 0, 0.38);
+    box-shadow:
+        0 4px 8px 0 rgba(0, 0, 0, 0.4),
+        0 6px 20px 0 rgba(0, 0, 0, 0.38);
     background-color: #22223b;
     color: ghostwhite;
 }
@@ -144,8 +155,9 @@ input:focus {
 body,
 .phrase,
 h4 {
-    font-family: Lato, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif,
-        'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
+    font-family:
+        Lato, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji',
+        'Segoe UI Emoji', 'Segoe UI Symbol';
 }
 
 p {
@@ -220,8 +232,7 @@ a > i {
     color: #f5fffa;
 }
 
-a:focus,
-a:hover {
+a {
     text-decoration: none;
 }
 
@@ -247,14 +258,18 @@ i.fas.fa-bars {
     padding: 1rem;
     display: inline-block;
     width: 100%;
-    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    box-shadow:
+        0 4px 8px 0 rgba(0, 0, 0, 0.2),
+        0 6px 20px 0 rgba(0, 0, 0, 0.19);
     transition: 0.4s cubic-bezier(0.45, 0.05, 0.55, 0.95);
     border: 1px solid transparent;
     border-radius: 4px;
 }
 
 .card:hover {
-    box-shadow: 0 4px 8px 0 rgba(255, 255, 255, 0.4), 0 6px 20px 0 rgba(255, 255, 255, 0.38);
+    box-shadow:
+        0 4px 8px 0 rgba(255, 255, 255, 0.4),
+        0 6px 20px 0 rgba(255, 255, 255, 0.38);
 }
 
 .infocard {
@@ -269,7 +284,9 @@ i.fas.fa-bars {
     /* border-image-source: linear-gradient(180deg, rgba(34, 34, 59, 1) 0%, #4A4E69 100%); */
     border-image-source: #22223b;
     border-image-slice: 1;
-    box-shadow: 0 4px 8px 0 rgba(255, 255, 255, 0.4), 0 6px 20px 0 rgba(255, 255, 255, 0.38);
+    box-shadow:
+        0 4px 8px 0 rgba(255, 255, 255, 0.4),
+        0 6px 20px 0 rgba(255, 255, 255, 0.38);
 }
 
 /* Keyframes for the fade-in */
@@ -344,7 +361,9 @@ form {
     text-align: center;
     background-color: ghostwhite;
     color: #050709;
-    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    box-shadow:
+        0 4px 8px 0 rgba(0, 0, 0, 0.2),
+        0 6px 20px 0 rgba(0, 0, 0, 0.19);
     transition: 0.4s cubic-bezier(0.45, 0.05, 0.55, 0.95);
     border: 1px solid transparent;
     border-radius: 4px;
@@ -352,11 +371,15 @@ form {
 }
 
 #searchBar:hover {
-    box-shadow: 0 4px 8px 0 rgba(255, 255, 255, 0.4), 0 6px 20px 0 rgba(255, 255, 255, 0.38);
+    box-shadow:
+        0 4px 8px 0 rgba(255, 255, 255, 0.4),
+        0 6px 20px 0 rgba(255, 255, 255, 0.38);
 }
 
 #searchBar:focus {
-    box-shadow: 0 4px 8px 0 rgba(255, 255, 255, 0.4), 0 6px 20px 0 rgba(255, 255, 255, 0.38);
+    box-shadow:
+        0 4px 8px 0 rgba(255, 255, 255, 0.4),
+        0 6px 20px 0 rgba(255, 255, 255, 0.38);
 }
 
 #searchBar input {
@@ -372,11 +395,15 @@ form {
 }
 
 input:focus #searchBar {
-    box-shadow: 0 4px 8px 0 rgba(255, 255, 255, 0.4), 0 6px 20px 0 rgba(255, 255, 255, 0.38);
+    box-shadow:
+        0 4px 8px 0 rgba(255, 255, 255, 0.4),
+        0 6px 20px 0 rgba(255, 255, 255, 0.38);
 }
 
 #searchBar input:focus + #searchBar {
-    box-shadow: 0 4px 8px 0 rgba(255, 255, 255, 0.4), 0 6px 20px 0 rgba(255, 255, 255, 0.38);
+    box-shadow:
+        0 4px 8px 0 rgba(255, 255, 255, 0.4),
+        0 6px 20px 0 rgba(255, 255, 255, 0.38);
 }
 
 #gab_icon {
@@ -390,7 +417,7 @@ input:focus #searchBar {
 }
 
 #wrapper_template {
-    /* padding-top: 5rem; */
+    padding-top: 5rem;
     /* padding-bottom: 6rem;
   padding-left: 1rem;
   padding-right: 1rem; */

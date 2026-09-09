@@ -1,134 +1,134 @@
 <!-- MENU WRAPPER -->
 <div class="container col-sm-offset-3 col-sm-6 padding-1rem fade-in align-center">
     @switch (menu.state()) {
+        <!-- ROOT MENU -->
+        @case ('ROOT') {
+            <div class="menu-level">
+                <a class="btn btn-success mr-2" (click)="menu.go('OPTIONS')">
+                    {{ 'menu.options' | translate }}
+                </a>
 
-    <!-- ROOT MENU -->
-    @case ('ROOT') {
-    <div class="menu-level">
-        <a class="btn btn-success mr-2" (click)="menu.go('OPTIONS')">
-            {{ 'MENU_options' | translate }}
-        </a>
+                <a class="btn btn-success mr-2" routerLink="/new">
+                    {{ 'menu.writeEntry' | translate }}
+                </a>
 
-        <a class="btn btn-success mr-2" routerLink="/new">
-            {{ 'MENU_writeEntry' | translate }}
-        </a>
+                <a class="btn btn-success mr-2" (click)="menu.go('SEARCH')">
+                    {{ 'menu.search' | translate }}
+                </a>
+            </div>
+        }
 
-        <a class="btn btn-success mr-2" (click)="menu.go('SEARCH')">
-            {{ 'MENU_search' | translate }}
-        </a>
-    </div>
+        <!-- OPTIONS MENU -->
+        @case ('OPTIONS') {
+            <div class="menu-level">
+                <a class="btn btn-success mr-2" (click)="menu.back()">
+                    <fa-icon [icon]="faChevronLeft"></fa-icon>
+                </a>
+                <a class="btn btn-success mr-2" (click)="menu.go('FILTER')">
+                    {{ 'menu.filter' | translate }}
+                </a>
+                <a class="btn btn-success mr-2" (click)="menu.go('SORT')">
+                    {{ 'menu.sort' | translate }}
+                </a>
+                <!-- (click)="randomize()" -->
+                <a class="btn btn-success mr-2">
+                    {{ 'menu.randomize' | translate }}
+                </a>
+            </div>
+        }
+
+        <!-- FILTER MENU -->
+        @case ('FILTER') {
+            <div class="menu-level">
+                <a class="btn btn-success mr-2" (click)="menu.back()">
+                    <fa-icon [icon]="faChevronLeft"></fa-icon>
+                </a>
+                <a class="btn btn-success mr-2" (click)="menu.go('FILTER_LANGUAGE')">
+                    {{ 'menu.language' | translate }}
+                </a>
+                <a class="btn btn-success mr-2" (click)="menu.go('FILTER_AMOUNT')">
+                    {{ 'menu.amount' | translate }}
+                </a>
+            </div>
+        }
+
+        <!-- FILTER: LANGUAGE -->
+        @case ('FILTER_LANGUAGE') {
+            <div class="menu-level">
+                <a class="btn btn-success mr-2" (click)="menu.back()">
+                    <fa-icon [icon]="faChevronLeft"></fa-icon>
+                </a>
+
+                <a class="btn btn-success mr-2" (click)="menuData.setLanguage('german')">
+                    {{ 'lang.de' | translate }}
+                </a>
+
+                <a class="btn btn-success mr-2" (click)="menuData.setLanguage('english')">
+                    {{ 'lang.en' | translate }}
+                </a>
+
+                <a class="btn btn-success mr-2" (click)="menuData.clearFilter()">
+                    {{ 'menu.clearFilter' | translate }}
+                </a>
+            </div>
+        }
+
+        <!-- FILTER: AMOUNT -->
+        @case ('FILTER_AMOUNT') {
+            <div class="menu-level">
+                <a class="btn btn-success mr-2" (click)="menu.back()">
+                    <fa-icon [icon]="faChevronLeft"></fa-icon>
+                </a>
+                <input
+                    type="number"
+                    class="menu-input"
+                    [value]="menuData.limit()"
+                    (input)="menuData.setLimit($event.target.valueAsNumber)"
+                />
+                <a class="btn btn-success mr-2" (click)="menuData.setLimit(99999)">
+                    {{ 'menu.showAll' | translate }}
+                </a>
+            </div>
+        }
+
+        <!-- SORT MENU -->
+        @case ('SORT') {
+            <div class="menu-level">
+                <a class="btn btn-success mr-2" (click)="menu.back()">
+                    <fa-icon [icon]="faChevronLeft"></fa-icon>
+                </a>
+
+                <a class="btn btn-success mr-2" (click)="menuData.setSortKey('date')">
+                    {{ 'sort.date' | translate }}
+                </a>
+
+                <a class="btn btn-success mr-2" (click)="menuData.setSortKey('length')">
+                    {{ 'sort.length' | translate }}
+                </a>
+
+                <a class="btn btn-success mr-2" (click)="menuData.setSortKey('agreeTotal')">
+                    {{ 'sort.votes' | translate }}
+                </a>
+
+                <a class="btn btn-success mr-2" (click)="menuData.clearSort()">
+                    {{ 'menu.clearSort' | translate }}
+                </a>
+            </div>
+        }
+
+        <!-- SEARCH MENU -->
+        @case ('SEARCH') {
+            <div class="menu-level">
+                <a class="btn btn-success mr-2" (click)="menu.back()">
+                    <fa-icon [icon]="faChevronLeft"></fa-icon>
+                </a>
+                <input
+                    type="text"
+                    class="menu-input"
+                    placeholder="{{ 'menu.searchPlaceholder' | translate }}"
+                    (input)="menuData.setSearch($event.target.value)"
+                />
+            </div>
+        }
     }
-
-    <!-- OPTIONS MENU -->
-    @case ('OPTIONS') {
-    <div class="menu-level">
-        <a class="btn btn-success mr-2" (click)="menu.back()">
-            {{ 'MENU_back' | translate }}
-        </a>
-        <a class="btn btn-success mr-2" (click)="menu.go('FILTER')">
-            {{ 'MENU_filter' | translate }}
-        </a>
-        <a class="btn btn-success mr-2" (click)="menu.go('SORT')">
-            {{ 'MENU_sort' | translate }}
-        </a>
-        <!-- (click)="randomize()" -->
-        <a class="btn btn-success mr-2">
-            {{ 'MENU_randomize' | translate }}
-        </a>
-    </div>
-    }
-
-    <!-- FILTER MENU -->
-    @case ('FILTER') {
-    <div class="menu-level">
-        <a class="btn btn-success mr-2" (click)="menu.back()">
-            {{ 'MENU_back' | translate }}
-        </a>
-        <a class="btn btn-success mr-2" (click)="menu.go('FILTER_LANGUAGE')">
-            {{ 'MENU_language' | translate }}
-        </a>
-        <a class="btn btn-success mr-2" (click)="menu.go('FILTER_AMOUNT')">
-            {{ 'MENU_amount' | translate }}
-        </a>
-    </div>
-    }
-
-    <!-- FILTER: LANGUAGE -->
-    @case ('FILTER_LANGUAGE') {
-    <div class="menu-level">
-        <a class="btn btn-success mr-2" (click)="menu.back()">
-            {{ 'MENU_back' | translate }}
-        </a>
-
-        <a class="btn btn-success mr-2" (click)="menuData.setLanguage('german')">
-            {{ 'LANG_de' | translate }}
-        </a>
-
-        <a class="btn btn-success mr-2" (click)="menuData.setLanguage('english')">
-            {{ 'LANG_en' | translate }}
-        </a>
-
-        <a class="btn btn-success mr-2" (click)="menuData.clearFilter()">
-            {{ 'MENU_clearFilter' | translate }}
-        </a>
-    </div>
-    }
-
-    <!-- FILTER: AMOUNT -->
-    @case ('FILTER_AMOUNT') {
-    <div class="menu-level">
-        <a class="btn btn-success mr-2" (click)="menu.back()">
-            {{ 'MENU_back' | translate }}
-        </a>
-        <input
-            type="number"
-            class="menu-input"
-            [value]="menuData.limit()"
-            (input)="menuData.setLimit($event.target.valueAsNumber)"
-        />
-        <a class="btn btn-success mr-2" (click)="menuData.setLimit(99999)">
-            {{ 'MENU_showAll' | translate }}
-        </a>
-    </div>
-    }
-
-    <!-- SORT MENU -->
-    @case ('SORT') {
-    <div class="menu-level">
-        <a class="btn btn-success mr-2" (click)="menu.back()">
-            {{ 'MENU_back' | translate }}
-        </a>
-
-        <a class="btn btn-success mr-2" (click)="menuData.setSortKey('date')">
-            {{ 'SORT_date' | translate }}
-        </a>
-
-        <a class="btn btn-success mr-2" (click)="menuData.setSortKey('length')">
-            {{ 'SORT_length' | translate }}
-        </a>
-
-        <a class="btn btn-success mr-2" (click)="menuData.setSortKey('agreeTotal')">
-            {{ 'SORT_votes' | translate }}
-        </a>
-
-        <a class="btn btn-success mr-2" (click)="menuData.clearSort()">
-            {{ 'MENU_clearSort' | translate }}
-        </a>
-    </div>
-    }
-
-    <!-- SEARCH MENU -->
-    @case ('SEARCH') {
-    <div class="menu-level">
-        <a class="btn btn-success mr-2" (click)="menu.back()">
-            {{ 'MENU_back' | translate }}
-        </a>
-        <input
-            type="text"
-            class="menu-input"
-            placeholder="{{ 'MENU_searchPlaceholder' | translate }}"
-            (input)="menuData.setSearch($event.target.value)"
-        />
-    </div>
-    } }
 </div>
